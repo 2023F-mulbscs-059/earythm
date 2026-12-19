@@ -54,3 +54,4 @@ For Play Store distribution, configure a signing keystore in
 
 Local-first and offline. No accounts, no cloud, no tracking.
 # earythm
+# earythm
